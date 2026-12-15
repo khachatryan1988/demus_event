@@ -4,7 +4,30 @@
 <meta property="og:type" content="website"><meta property="og:locale" content="hy_AM"><meta property="og:title" content="Հրավիրատոմս 2026"><meta property="og:description" content="Դեկտեմբերի 26 | 18:00–22:00 | Կոնգրես Բեսթ Վեսթերն"><meta property="og:image" content="https://event.domus.am/invitation.png"><meta property="og:url" content="https://event.domus.am/"><meta name="twitter:card" content="summary_large_image">
 <style>
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#254887,#101831 85%);color:#fff;font-family:system-ui,sans-serif;min-height:100vh}main{max-width:650px;margin:auto;padding:24px 16px 40px;text-align:center;animation:appear .8s ease-out}.art{display:block;width:100%;height:auto;box-shadow:0 18px 60px #0005}.gear{transform-box:view-box;transform-origin:0px 0px;animation:spin var(--period) linear infinite;animation-direction:var(--direction)}@keyframes spin{to{transform:rotate(360deg)}}.paused .gear{animation-play-state:paused}h2{font-size:18px;font-weight:500;color:#e0c78c;margin:28px 0 16px}.timer{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.timer[hidden]{display:none}.unit{border:1px solid #cbb47c66;padding:12px 2px;border-radius:8px;background:#ffffff08}.unit strong{display:block;font-size:clamp(22px,5vw,36px);font-variant-numeric:tabular-nums;color:#e0c78c}.unit span{font-size:12px}.actions{display:grid;gap:10px;margin-top:24px}.actions a{display:block;padding:15px;border:1px solid #d8bd80;border-radius:8px;color:#142044;background:#d8bd80;text-decoration:none;font-weight:600}.motion{border:0;background:none;color:#e0c78c;font:inherit;font-size:12px;margin-top:12px;cursor:pointer;padding:8px}.motion:focus-visible{outline:2px solid #e0c78c}@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){main{animation:none}}
-</style></head><body><main>
+
+.toast-intro{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;background:radial-gradient(ellipse at center,#254887e8,#101831f5);animation:toastFade 6.5s both;overflow:hidden;pointer-events:none}
+.toast-intro svg{width:min(92vw,680px);height:auto;overflow:visible;filter:drop-shadow(0 8px 14px #0005)}
+.toast-left{animation:toastLeft 6.5s both}.toast-right{animation:toastRight 6.5s both}.toast-spark{transform-origin:300px 100px;animation:toastSpark 6.5s both}
+@keyframes toastLeft{0%{transform:translate(-650px,20px) rotate(-12deg)} 38%{transform:translate(0,0)} 46%{transform:translate(0,-4px)} 56%,76%{transform:translate(-12px,0)} 100%{transform:translate(-650px,20px)}}
+@keyframes toastRight{0%{transform:translate(650px,20px) rotate(12deg)} 38%{transform:translate(0,0)} 46%{transform:translate(0,-4px)} 56%,76%{transform:translate(12px,0)} 100%{transform:translate(650px,20px)}}
+@keyframes toastSpark{0%,36%{opacity:0;transform:scale(.3)} 44%{opacity:1;transform:scale(1)} 65%,100%{opacity:0;transform:scale(1.6)}}
+@keyframes toastFade{0%,76%{opacity:1}100%{opacity:0}}
+
+
+.toast-intro{background:radial-gradient(ellipse at 50% 45%,#24477e 0%,#111a36 75%);}
+.toast-intro svg{position:relative;z-index:2;width:min(94vw,760px);filter:drop-shadow(0 12px 24px #0008)}
+.toast-intro canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;}
+.toast-spark{filter:drop-shadow(0 0 12px #ffe5a0)}
+.toast-intro .bubble{animation:bubbleRise 1.8s linear infinite;}
+@keyframes bubbleRise{0%{transform:translateY(9px);opacity:0}30%{opacity:.9}100%{transform:translateY(-18px);opacity:0}}
+@keyframes toastLeft{0%{transform:translate(-650px,40px) rotate(-8deg)} 38%{transform:translate(4px,0)} 44%{transform:translate(4px,-3px)} 53%,76%{transform:translate(-12px,0)} 100%{transform:translate(-650px,20px)}}
+@keyframes toastRight{0%{transform:translate(650px,40px) rotate(8deg)} 38%{transform:translate(-4px,0)} 44%{transform:translate(-4px,-3px)} 53%,76%{transform:translate(12px,0)} 100%{transform:translate(650px,20px)}}
+</style></head><body><div class="toast-intro" id="toastIntro" aria-hidden="true"><canvas id="fireworks"></canvas><svg viewBox="0 0 600 330" xmlns="http://www.w3.org/2000/svg"><defs>
+<linearGradient id="toastGlass" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="#d9edff" stop-opacity=".5"/><stop offset=".16" stop-color="#fff" stop-opacity=".12"/><stop offset=".48" stop-color="#fff" stop-opacity=".03"/><stop offset=".82" stop-color="#d5e9ff" stop-opacity=".25"/><stop offset="1" stop-color="#fff" stop-opacity=".6"/></linearGradient>
+<linearGradient id="toastWine" x1="0%" y1="0%" x2="25%" y2="100%"><stop stop-color="#fff7d0"/><stop offset=".35" stop-color="#edca79"/><stop offset="1" stop-color="#b87928"/></linearGradient>
+<g id="toastFlute"><path d="M-43 0 H43 L35 90 Q29 130 5 147 L3 238 Q3 245 28 249 Q39 253 34 258 H-34 Q-39 253 -28 249 Q-3 245 -3 238 L-5 147 Q-29 130 -35 90Z" fill="url(#toastGlass)" stroke="#f8eac6" stroke-width="2.5"/><path d="M-36 42 H36 L29 90 Q23 122 0 137 Q-23 122 -29 90Z" fill="url(#toastWine)" opacity=".9"/><ellipse cy="42" rx="36" ry="5" fill="#ffe6a3"/><ellipse rx="43" ry="5" fill="none" stroke="#fff5da" stroke-width="2"/><path d="M-32 12 L-25 80 Q-20 112 -10 120" fill="none" stroke="white" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/><g class="bubble" fill="#fff9d3" opacity=".8"><circle cx="-12" cy="72" r="2.5"/><circle cx="13" cy="88" r="2"/><circle cx="5" cy="58" r="3"/><circle cx="-4" cy="110" r="2"/><circle cx="20" cy="66" r="1.5"/></g></g></defs>
+<g class="toast-left"><use href="#toastFlute" transform="translate(257 63) rotate(21)"/></g><g class="toast-right"><use href="#toastFlute" transform="translate(343 63) rotate(-21)"/></g>
+<g class="toast-spark" fill="#ffe3a0" stroke="#ffe3a0" stroke-linecap="round"><path d="M300 77 V44 M280 83 L261 60 M320 83 L339 60 M300 104 V126" stroke-width="3"/><path d="M300 77 L305 91 L319 96 L305 101 L300 115 L295 101 L281 96 L295 91Z" stroke="none"/><circle cx="250" cy="88" r="3"/><circle cx="350" cy="88" r="3"/><circle cx="320" cy="40" r="2.5"/><circle cx="280" cy="40" r="2.5"/></g></svg></div><main>
 <svg class="art" viewBox="0 0 750 1066" role="img" aria-labelledby="invitation-title invitation-desc" xmlns="http://www.w3.org/2000/svg">
 <title id="invitation-title">Հրավիրատոմս 2026</title><desc id="invitation-desc">Տարեվերջյան միջոցառում՝ դեկտեմբերի 26-ին, ժամը 18:00–22:00, Կոնգրես Բեսթ Վեսթերն, Իտալիայի փողոց 1, Երևան</desc>
 <defs><image id="art" href="invitation.png" width="750" height="1066"/><filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.5"/></filter><clipPath id="patch-limit"><rect x="365" y="438" width="347" height="500"/></clipPath><mask id="gear-patch" maskUnits="userSpaceOnUse" x="0" y="0" width="750" height="1066"><g filter="url(#soft)"><circle cx="432.5" cy="558" r="64" fill="white"/><circle cx="584" cy="519" r="74" fill="white"/><circle cx="516" cy="631" r="67" fill="white"/><circle cx="655" cy="601" r="48" fill="white"/><circle cx="437" cy="712" r="54" fill="white"/><circle cx="613" cy="730" r="99" fill="white"/><circle cx="492" cy="793" r="52" fill="white"/><circle cx="590" cy="853" r="47" fill="white"/><circle cx="442" cy="880" r="51" fill="white"/></g></mask><clipPath id="logo-duson"><circle cx="432.5" cy="558" r="37.5"/></clipPath><clipPath id="logo-promas"><circle cx="584" cy="519" r="55.5"/></clipPath><clipPath id="logo-decora-group"><circle cx="516" cy="631" r="48"/></clipPath><clipPath id="logo-doorman"><circle cx="437" cy="712" r="34.5"/></clipPath><clipPath id="logo-domus"><circle cx="613" cy="730" r="74"/></clipPath><clipPath id="logo-bardi"><circle cx="492" cy="793" r="36.5"/></clipPath><clipPath id="logo-decora"><circle cx="442" cy="880" r="33.5"/></clipPath></defs>
@@ -69,6 +92,23 @@ function moveFrame(now){
     }
     requestAnimationFrame(moveFrame);
 }
-requestAnimationFrame(moveFrame);
+
+(function festiveFireworks(){
+ const canvas=document.getElementById('fireworks'), ctx=canvas.getContext('2d'); if(!ctx)return;
+ let w,h,dpr,particles=[],frame,started=performance.now(),last=started;
+ const colors=['#ffe6a0','#ffffff','#e9bc59','#9ecbff','#f5d39b'];
+ const schedule=[[2.45,.50,.29],[2.65,.20,.24],[2.85,.80,.23],[3.25,.13,.60],[3.48,.87,.57],[3.85,.32,.15],[4.05,.68,.14],[4.42,.23,.43],[4.65,.77,.42],[5.0,.50,.12]];
+ let next=0;
+ function resize(){w=canvas.clientWidth;h=canvas.clientHeight;dpr=Math.min(devicePixelRatio||1,2);canvas.width=w*dpr;canvas.height=h*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);}
+ resize();window.addEventListener('resize',resize);
+ function burst(x,y){const scale=Math.min(w,h)/700;for(let i=0;i<85;i++){const a=Math.random()*Math.PI*2,v=(35+Math.random()*150)*scale;particles.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,age:0,life:.7+Math.random()*1.3,color:colors[i%colors.length],size:1+Math.random()*1.7});}}
+ function draw(now){if(!canvas.isConnected){window.removeEventListener('resize',resize);return;}const elapsed=(now-started)/1000,dt=Math.min(.04,(now-last)/1000);last=now;ctx.clearRect(0,0,w,h);while(next<schedule.length&&elapsed>=schedule[next][0]){const [,x,y]=schedule[next++];burst(x*w,y*h);}ctx.globalCompositeOperation='lighter';for(const p of particles){p.age+=dt;if(p.age>=p.life)continue;const ox=p.x,oy=p.y;p.vx*=Math.pow(.64,dt);p.vy=p.vy*Math.pow(.64,dt)+45*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;ctx.globalAlpha=Math.pow(1-p.age/p.life,1.3);ctx.strokeStyle=p.color;ctx.fillStyle=p.color;ctx.lineWidth=p.size;ctx.beginPath();ctx.moveTo(ox-p.vx*.045,oy-p.vy*.045);ctx.lineTo(p.x,p.y);ctx.stroke();ctx.beginPath();ctx.arc(p.x,p.y,p.size*.6,0,Math.PI*2);ctx.fill();}particles=particles.filter(p=>p.age<p.life);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over';if(elapsed<6.6)frame=requestAnimationFrame(draw);else window.removeEventListener('resize',resize);}
+ frame=requestAnimationFrame(draw);
+})();
+
+const intro=document.getElementById('toastIntro');
+
+function startGears(){intro.remove();lastFrame=performance.now();requestAnimationFrame(moveFrame);}
+requestAnimationFrame(()=>{requestAnimationFrame(()=>{setTimeout(startGears, 6500);});});
 
 </script></body></html>
